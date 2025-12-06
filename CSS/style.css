@@ -1,0 +1,325 @@
+/* Styling Global dan Reset */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+section {
+    padding: 20px 10%; /* Padding horizontal untuk konten */
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+/* Navigasi Bar (Disesuaikan) */
+.navbar {
+    display: flex;
+    /* Menggunakan padding lebih sedikit secara vertikal, namun cukup horizontal */
+    padding: 10px 10%; 
+    background-color: white;
+    /* Menghilangkan shadow agar lebih minimalis seperti wireframe */
+    /* box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); */ 
+    
+    /* Mengatur jarak antara logo dan navigasi */
+    justify-content: space-between; 
+    align-items: center;
+    border-bottom: 1px solid #eee; /* Garis tipis di bawah navbar */
+}
+
+/* Logo (Disesuaikan) */
+.logo {
+    /* Menggunakan Flexbox untuk menempatkan logo teks di samping gambar (placeholder) */
+    display: flex;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.0em; /* Ukuran font sedikit lebih kecil */
+    color: #333;
+}
+
+/* Placeholder Logo Gambar */
+/* Styling Gambar Logo (Tambahan) */
+.logo-image {
+    width: 70px; /* Atur lebar gambar */
+    height: 70px; /* Atur tinggi gambar */
+    border-radius: 50%; /* Membuat gambar menjadi bulat sempurna */
+    object-fit: cover; /* Memastikan gambar mengisi area tanpa terdistorsi */
+    margin-right: 10px;
+    /* Tambahkan border jika diperlukan */
+    border: 2px solid #333; 
+}
+
+/* Tautan Navigasi */
+.navbar nav {
+    /* Mengatur agar tautan berada di sisi kanan */
+    margin-left: auto;
+}
+
+/* Tautan Navigasi yang Dimodifikasi */
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 20px;
+    font-size: 0.9em;
+
+    /* Styling Kotak dan Warna Biru */
+    padding: 8px 15px; /* Menambahkan padding agar kotak terlihat */
+    border: 1px solid #ccc; /* Border abu-abu tipis untuk membuat kotak */
+    border-radius: 5px; /* Sedikit lengkungan pada sudut kotak */
+    
+    /* Mengubah warna saat mouse diarahkan (hover) */
+    transition: background-color 0.3s, color 0.3s; /* Efek transisi halus */
+}
+
+/* Efek Hover (Saat mouse di atas tautan) */
+.navbar a:hover {
+    color: white; /* Teks menjadi putih */
+    background-color: #007bff; /* Latar belakang menjadi biru (Kode biru standar) */
+    border-color: #007bff; /* Border juga menjadi biru */
+}
+
+
+/* Bagian Hero */
+.hero-section {
+    text-align: left;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.greeting {
+    margin-bottom: 5px;
+}
+
+.main-content-placeholder {
+    width: 100%;
+    height: 300px;
+    background-color: #eee;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #999;
+    border: 1px solid #ccc;
+}
+
+.headquarter-section {
+    text-align: center;
+    padding-top: 40px;
+}
+
+.headquarter-circles {
+    display: flex;
+    justify-content: center;
+    gap: 40px; 
+    margin-top: 30px;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #007bff;
+    border-radius: 50%; /* Membuat kontainer menjadi bulat */
+    overflow: hidden; /* MEMOTONG konten yang melebihi batas bulatan */
+    position: relative; /* Penting untuk menempatkan overlay atau nama kota */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    
+    /* Ganti display: flex di sini jika Anda ingin nama kota di luar gambar */
+    display: flex; 
+    flex-direction: column; /* Menyusun item secara vertikal */
+    justify-content: center; 
+    align-items: center;
+}
+
+.city-photo {
+    /* Properti untuk gambar di dalam bulatan */
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; /* Memastikan gambar mengisi penuh */
+    display: block; 
+}
+
+/* Menata Nama Kota */
+.city-name-overlay {
+    /* Menempatkan nama kota di bagian bawah bulatan sebagai overlay */
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Latar belakang gelap transparan */
+    color: white;
+    font-weight: bold;
+    font-size: 0.9em;
+    padding: 5px 0;
+    text-align: center;
+}
+/* Styling untuk Section Profile dan Portfolio */
+
+.profile-section, .Portfolio-secation {
+    padding: 40px 10%;
+    margin-bottom: 20px;
+    background-color: white;
+    border-top: 1px solid #ccc;
+}
+
+.profile-section h1, .Portfolio-secation h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #007bff; /* Menggunakan warna biru yang sama */
+}
+
+/* Styling Header Profil (Foto dan Nama) */
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-bottom: 2px solid #eee;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 70%; /* Membuat foto profil bulat */
+    object-fit: cover;
+    border: 3px solid #7f8286;
+}
+
+.profile-header h1 {
+    margin: 0;
+    text-align: left;
+}
+
+.profile-header p {
+    margin: 0;
+    color: #555;
+}
+
+/* Styling Tabel Kontak */
+.Portfolio-secation table {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px 0;
+    border-collapse: collapse;
+}
+
+.Portfolio-secation th, .Portfolio-secation td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+
+.Portfolio-secation th {
+    background-color: #f2f2f2;
+    width: 35%;
+}
+
+/* Styling Keahlian (Skills) */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+.skills-list span {
+    background-color: #e9f5ff; /* Latar belakang biru muda */
+    color: #007bff; /* Teks biru */
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    border: 1px solid #007bff;
+}
+
+/* Styling Proyek */
+.project {
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.project h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+/* Bagian Message Us */
+.message-us-section {
+    padding-bottom: 50px;
+}
+
+.message-container {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.message-form {
+    flex: 1;
+    max-width: 450px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="date"],
+.form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.radio-group {
+    display: flex;
+    gap: 20px;
+}
+
+button[type="submit"] {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Output Box (Sisi Kanan) */
+.form-output-box {
+    flex: 1;
+    max-width: 450px;
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    min-height: 200px;
+    box-sizing: border-box;
+    font-size: 0.9em;
+}
+
+.form-output-box p {
+    margin: 5px 0;
+}
+
+#currentTime {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px 10%;
+    font-size: 0.8em;
+    color: #131212;
+    background-color: #f4f4f4;
+}
